@@ -25,9 +25,9 @@ export default function App() {
       const data = await res.json();
 
       if (data.success) {
-        setSavedMessage("Answer saved to backend ✔️");
+        setSavedMessage("Done ✔️ ");
       } else {
-        setSavedMessage("Failed to save ❌");
+        setSavedMessage("Something is wrong, so relax a bit, someone will look into it ❌");
       }
     } catch (err) {
       console.error(err);

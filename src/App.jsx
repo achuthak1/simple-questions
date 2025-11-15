@@ -4,8 +4,8 @@ export default function App() {
   const [selected, setSelected] = useState(null);
   const [savedMessage, setSavedMessage] = useState("");
 
-  const question = "Do you like coffee?";
-  const options = ["Yes", "No"];
+  const question = "Should i be ";
+  const options = ["Selfish", "Selfless"];
 
   const saveAnswer = async (option) => {
     setSelected(option);
